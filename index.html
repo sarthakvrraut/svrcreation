@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVRCREATION - Creative Tech Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            animation: fadeOut 1.5s ease-in-out forwards;
+            animation-delay: 1s;
+        }
+
+        .loader-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .loader-logo {
+            width: 80px;
+            height: 80px;
+            animation: logoLoad 2s ease-in-out;
+        }
+
+        .loader-logo svg {
+            width: 100%;
+            height: 100%;
+            stroke: var(--accent);
+            stroke-dasharray: 200;
+            stroke-dashoffset: 200;
+            animation: drawLogo 1.5s ease-in-out forwards;
+        }
+
+        @keyframes logoLoad {
+            0% { opacity: 0; transform: scale(0.8); }
+            50% { opacity: 1; }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes drawLogo {
+            to { stroke-dashoffset: 0; }
+        }
+
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; pointer-events: none; }
+        }
+
+        .loader-text {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg viewBox="0 0 100 100">
+                    <rect x="35" y="20" width="30" height="60" fill="none" stroke="currentColor" stroke-width="2" rx="3"/>
+                    <line x1="35" y1="32" x2="65" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="44" x2="65" y2="44" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="56" x2="65" y2="56" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="68" x2="65" y2="68" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="30" cy="32" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="44" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="56" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="68" r="2" fill="currentColor"/>
+                    <line x1="40" y1="10" x2="55" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="55" cy="18" r="2" fill="currentColor"/>
+                </svg>
+            </div>
+            <div class="loader-text">SVRCREATION</div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" class="logo-svg">
+                    <!-- Server/Creation inspired logo -->
+                    <!-- Main server tower -->
+                    <rect x="35" y="20" width="30" height="60" fill="none" stroke="currentColor" stroke-width="2" rx="3"/>
+                    <!-- Server segments -->
+                    <line x1="35" y1="32" x2="65" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="44" x2="65" y2="44" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="56" x2="65" y2="56" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="68" x2="65" y2="68" stroke="currentColor" stroke-width="1.5"/>
+                    <!-- Activity indicators (left side) -->
+                    <circle cx="30" cy="32" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="44" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="56" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="68" r="2" fill="currentColor"/>
+                    <!-- Top accent line (creation spark) -->
+                    <line x1="40" y1="10" x2="55" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="55" cy="18" r="2" fill="currentColor"/>
+                </svg>
+                <span>SVRCREATION</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#web-design" class="nav-link">Web Design</a></li>
+                <li><a href="#advertising" class="nav-link">Advertising</a></li>
+                <li><a href="#software" class="nav-link">Software</a></li>
+                <li><a href="#automation" class="nav-link">Automation</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(168, 168, 168, 0.08)" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)"/>
+            </svg>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-scroll>
+                Creative Tech Solutions
+            </h1>
+            <p class="hero-subtitle" data-scroll>
+                Transforming Ideas Into Digital Reality
+            </p>
+            <div class="hero-buttons" data-scroll>
+                <a href="contact.html" class="btn btn-primary">Get Started</a>
+                <a href="#web-design" class="btn btn-secondary">Explore</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Web Design Section -->
+    <section id="web-design" class="service-section">
+        <div class="section-background">
+            <div class="blob blob-3"></div>
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid-web" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="7.5" cy="7.5" r="0.5" fill="rgba(209, 209, 209, 0.08)"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-web)"/>
+            </svg>
+        </div>
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <h2>Web Design & Development</h2>
+                <p>Beautiful, responsive websites that convert visitors into customers</p>
+            </div>
+            <div class="service-cards">
+                <div class="card" data-scroll>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <line x1="9" y1="3" x2="9" y2="21"/>
+                            <line x1="15" y1="3" x2="15" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Works flawlessly on all devices and screen sizes</p>
+                </div>
+                <div class="card" data-scroll>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"></polyline>
+                        </svg>
+                    </div>
+                    <h3>High Performance</h3>
+                    <p>Lightning-fast loading times and optimized performance</p>
+                </div>
+                <div class="card" data-scroll>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L15 10H23L17 15L19 23L12 19L5 23L7 15L1 10H9L12 2Z"/>
+                        </svg>
+                    </div>
+                    <h3>Custom Solutions</h3>
+                    <p>Tailored to your unique business requirements</p>
+                </div>
+            </div>
+            <div class="cta" data-scroll>
+                <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advertising Section -->
+    <section id="advertising" class="service-section advertising">
+        <div class="section-background">
+            <div class="blob blob-4"></div>
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid-ads" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <rect x="5" y="5" width="2" height="2" fill="rgba(168, 168, 168, 0.08)"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-ads)"/>
+            </svg>
+        </div>
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <h2>Online Advertising</h2>
+                <p>Strategic campaigns across all major platforms</p>
+            </div>
+            <div class="platform-grid">
+                <div class="platform-card" data-scroll>
+                    <div class="platform-icon">
+                        <svg viewBox="0 0 100 100" fill="currentColor">
+                            <circle cx="50" cy="50" r="40" opacity="0.2"/>
+                            <path d="M 50 20 L 70 40 L 70 80 L 30 80 L 30 40 Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Facebook & Instagram</h3>
+                    <p>Targeted campaigns to reach your ideal audience</p>
+                </div>
+                <div class="platform-card" data-scroll>
+                    <div class="platform-icon">
+                        <svg viewBox="0 0 100 100" fill="currentColor">
+                            <circle cx="50" cy="50" r="40" opacity="0.2"/>
+                            <path d="M 30 50 L 50 30 L 70 50 L 70 70 L 30 70 Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Google Ads</h3>
+                    <p>Search and display ads for maximum visibility</p>
+                </div>
+                <div class="platform-card" data-scroll>
+                    <div class="platform-icon">
+                        <svg viewBox="0 0 100 100" fill="currentColor">
+                            <circle cx="50" cy="50" r="40" opacity="0.2"/>
+                            <circle cx="35" cy="35" r="8" fill="currentColor"/>
+                            <circle cx="65" cy="35" r="8" fill="currentColor"/>
+                            <path d="M 35 65 Q 50 75 65 65" stroke="currentColor" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>AdSense & AdMob</h3>
+                    <p>Monetize your content intelligently</p>
+                </div>
+            </div>
+            <div class="cta" data-scroll>
+                <a href="contact.html" class="btn btn-primary">Start Advertising</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software Section -->
+    <section id="software" class="service-section software">
+        <div class="section-background">
+            <div class="blob blob-5"></div>
+            <div class="blob blob-6"></div>
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid-soft" width="12" height="12" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="6" x2="12" y2="6" stroke="rgba(209, 209, 209, 0.08)" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-soft)"/>
+            </svg>
+        </div>
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <h2>AI Software Solutions</h2>
+                <p>Intelligent automation for your business</p>
+            </div>
+            <div class="software-grid">
+                <div class="software-card" data-scroll>
+                    <div class="software-badge">AI Powered</div>
+                    <h3>DockSense AI</h3>
+                    <p>Intelligent Docker container orchestration and management system</p>
+                    <ul class="features">
+                        <li>Auto-scaling containers</li>
+                        <li>Real-time monitoring</li>
+                        <li>Predictive optimization</li>
+                    </ul>
+                    <a href="docksense-ai.html" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="software-card" data-scroll>
+                    <div class="software-badge">Automation</div>
+                    <h3>DynaMate AI</h3>
+                    <p>Adaptive workflow automation for complex business processes</p>
+                    <ul class="features">
+                        <li>Intelligent workflows</li>
+                        <li>Task scheduling</li>
+                        <li>Process optimization</li>
+                    </ul>
+                    <a href="dynamate-ai.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Automation Section -->
+    <section id="automation" class="service-section automation">
+        <div class="section-background">
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid-auto" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="0" x2="20" y2="20" stroke="rgba(168, 168, 168, 0.08)" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-auto)"/>
+            </svg>
+            <div class="blob blob-7"></div>
+        </div>
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <h2>Smart Automation</h2>
+                <p>Solve complex problems with intelligent solutions</p>
+            </div>
+            <div class="automation-content">
+                <div class="automation-text" data-scroll>
+                    <h3>Tell us your challenge</h3>
+                    <p>We analyze your unique business problems and design computational solutions that streamline operations, reduce costs, and boost productivity.</p>
+                    <div class="benefits">
+                        <div class="benefit">
+                            <span class="benefit-check">✓</span>
+                            <span>Custom algorithms</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-check">✓</span>
+                            <span>Scalable architecture</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-check">✓</span>
+                            <span>24/7 support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="automation-form" data-scroll>
+                    <form class="form-group">
+                        <div class="form-item">
+                            <label for="problem">Your Challenge</label>
+                            <textarea id="problem" placeholder="Describe your problem..." rows="4" required></textarea>
+                        </div>
+                        <div class="form-item">
+                            <label for="category">Category</label>
+                            <select id="category" required>
+                                <option value="">Select category</option>
+                                <option value="data">Data Processing</option>
+                                <option value="scheduling">Task Scheduling</option>
+                                <option value="integration">System Integration</option>
+                                <option value="analytics">Analytics</option>
+                                <option value="ml">Machine Learning</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SVRCREATION</h4>
+                <p>Building the future with creative tech solutions</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#web-design">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SVRCREATION. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SVRCREATION</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" class="logo-svg">
+                    <!-- Server/Creation inspired logo -->
+                    <!-- Main server tower -->
+                    <rect x="35" y="20" width="30" height="60" fill="none" stroke="currentColor" stroke-width="2" rx="3"/>
+                    <!-- Server segments -->
+                    <line x1="35" y1="32" x2="65" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="44" x2="65" y2="44" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="56" x2="65" y2="56" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="35" y1="68" x2="65" y2="68" stroke="currentColor" stroke-width="1.5"/>
+                    <!-- Activity indicators (left side) -->
+                    <circle cx="30" cy="32" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="44" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="56" r="2" fill="currentColor"/>
+                    <circle cx="30" cy="68" r="2" fill="currentColor"/>
+                    <!-- Top accent line (creation spark) -->
+                    <line x1="40" y1="10" x2="55" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="55" cy="18" r="2" fill="currentColor"/>
+                </svg>
+                <span>SVRCREATION</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#web-design" class="nav-link">Services</a></li>
+                <li><a href="index.html#software" class="nav-link">Software</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Background Graphics -->
+    <div class="hero-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+                <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(168, 168, 168, 0.08)" stroke-width="0.5"/>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)"/>
+        </svg>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-scroll>Get In Touch</h1>
+            <p class="hero-subtitle" data-scroll>Have a project in mind? Let's talk about it.</p>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="service-section">
+        <div class="section-background">
+            <div class="blob blob-3"></div>
+            <svg class="grid-pattern" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid-contact" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="7.5" cy="7.5" r="0.5" fill="rgba(209, 209, 209, 0.08)"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-contact)"/>
+            </svg>
+        </div>
+        <div class="section-container">
+            <div class="automation-content">
+                <!-- Contact Info -->
+                <div class="automation-text" data-scroll>
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem;">Contact Information</h2>
+                    
+                    <div class="info-box">
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Email</h3>
+                        <p style="color: var(--text-secondary);">
+                            <a href="mailto:hello@svrcreation.co.in" style="color: var(--accent); text-decoration: none;">hello@svrcreation.co.in</a>
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Website</h3>
+                        <p style="color: var(--text-secondary);">
+                            <a href="https://svrcreation.co.in" style="color: var(--accent); text-decoration: none;">svrcreation.co.in</a>
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">What We Do</h3>
+                        <ul class="features">
+                            <li>Web Design & Development</li>
+                            <li>Online Advertising Campaigns</li>
+                            <li>AI Software Solutions</li>
+                            <li>Smart Process Automation</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box">
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Response Time</h3>
+                        <p style="color: var(--text-secondary);">We respond within 24 hours</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="automation-form" data-scroll>
+                    <form class="form-group">
+                        <h2 style="margin-bottom: 2rem; color: var(--text-primary);">Send a Message</h2>
+                        
+                        <div class="form-item">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="service">Service</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="web">Web Design</option>
+                                <option value="ads">Advertising</option>
+                                <option value="software">Software</option>
+                                <option value="automation">Automation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; cursor: pointer;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SVRCREATION</h4>
+                <p>Creative tech solutions for modern businesses</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#web-design">Services</a></li>
+                    <li><a href="index.html#software">Software</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SVRCREATION. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .info-box {
+            padding: 1.5rem;
+            background: rgba(26, 31, 58, 0.4);
+            border: 1px solid rgba(168, 168, 168, 0.15);
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .info-box:hover {
+            border-color: var(--accent);
+            background: rgba(26, 31, 58, 0.6);
+        }
+
+        .info-box a:hover {
+            color: var(--primary) !important;
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

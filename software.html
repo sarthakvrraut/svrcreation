@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Powered Software Solutions - DockSense AI & DynaMate AI">
+    <title>Software - NEXUS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                        <defs>
+                            <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color: var(--primary); stop-opacity: 1" />
+                                <stop offset="100%" style="stop-color: var(--accent); stop-opacity: 1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 20,80 L 50,20 L 80,80" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="30" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <path d="M 35,50 L 65,50 M 50,35 L 50,65" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                    </svg>
+                    <span>NEXUS</span>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#website-building" class="nav-link">Web Design</a>
+                <a href="advertisement.html" class="nav-link">Advertising</a>
+                <a href="software.html" class="nav-link active">Software</a>
+                <a href="automation.html" class="nav-link">Automation</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="theme-icon sun-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="theme-icon moon-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" style="margin-top: 70px;">
+        <div class="hero-bg">
+            <canvas id="heroCanvas"></canvas>
+            <div class="blur-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">AI-Powered Software Solutions</h1>
+            <p class="hero-subtitle">Automate, optimize, and scale with cutting-edge AI</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('software-products')">
+                    Explore Software
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('software-contact')">
+                    Contact Us
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Software Products Section -->
+    <section id="software-products" class="service-section">
+        <div class="section-header">
+            <h2>Our Software Products</h2>
+            <p>Next-generation AI tools for modern development</p>
+        </div>
+
+        <div class="templates-grid" id="softwareGrid">
+            <!-- Populated by JavaScript -->
+        </div>
+
+        <!-- Detailed Software Features -->
+        <div class="software-features">
+            <div class="feature-block">
+                <h3>🐳 DockSense AI</h3>
+                <p>Intelligent Docker container management and monitoring platform that uses AI to optimize resource allocation, predict failures, and secure your infrastructure.</p>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <strong>Real-time Monitoring:</strong> Monitor container health with AI-powered anomaly detection
+                    </div>
+                    <div class="feature-item">
+                        <strong>Auto-scaling:</strong> Automatically scale containers based on demand predictions
+                    </div>
+                    <div class="feature-item">
+                        <strong>Security Audit:</strong> AI-driven security scanning and vulnerability detection
+                    </div>
+                    <div class="feature-item">
+                        <strong>Performance Analytics:</strong> Detailed performance insights and optimization recommendations
+                    </div>
+                </div>
+
+                <div class="feature-cta">
+                    <button class="btn btn-primary" onclick="window.open('https://dockmateai.netlify.app', '_blank')">Learn More About DockSense AI</button>
+                </div>
+            </div>
+
+            <div class="feature-block">
+                <h3>⚡ DynaMate AI</h3>
+                <p>Dynamic resource allocation engine that learns from your system patterns to predict resource needs and optimize costs in real-time.</p>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <strong>ML Optimization:</strong> Machine learning models that learn from your usage patterns
+                    </div>
+                    <div class="feature-item">
+                        <strong>Cost Reduction:</strong> Reduce infrastructure costs by up to 40% through smart allocation
+                    </div>
+                    <div class="feature-item">
+                        <strong>Predictive Analytics:</strong> Forecast resource needs days in advance
+                    </div>
+                    <div class="feature-item">
+                        <strong>Multi-Cloud Support:</strong> Works seamlessly across AWS, GCP, and Azure
+                    </div>
+                </div>
+
+                <div class="feature-cta">
+                    <button class="btn btn-primary" onclick="window.open('https://dockmateai.netlify.app', '_blank')">Learn More About DynaMate AI</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-cta">
+            <h3>Ready to Empower Your Systems?</h3>
+            <button class="btn btn-primary" onclick="scrollToSection('software-contact')">Get Started Today</button>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="software-contact" class="contact-form" onsubmit="handleFormSubmit(event, 'software')">
+            <h3>Interested in our AI software solutions?</h3>
+
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Company</label>
+                <input type="text" name="company" placeholder="Company Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Interested Products</label>
+                <div class="form-categories">
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="products" value="docksense" required>
+                        <span>DockSense AI</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="products" value="dynamate" required>
+                        <span>DynaMate AI</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Current Infrastructure</label>
+                <select name="infrastructure" required>
+                    <option value="">Select your infrastructure</option>
+                    <option value="aws">AWS</option>
+                    <option value="gcp">Google Cloud</option>
+                    <option value="azure">Microsoft Azure</option>
+                    <option value="docker">Docker/Kubernetes</option>
+                    <option value="hybrid">Hybrid Cloud</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Tell us about your use case</label>
+                <textarea name="message" placeholder="Describe your infrastructure challenges..." rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Request Demo</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="index.html#website-building">Web Design</a>
+                <a href="advertisement.html">Advertising</a>
+                <a href="software.html">Software</a>
+                <a href="automation.html">Automation</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Discord</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXUS. All rights reserved. | Created with passion and code</p>
+        </div>
+    </footer>
+
+    <style>
+        .software-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: var(--spacing-2xl);
+            margin: var(--spacing-2xl) 0;
+        }
+
+        .feature-block {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: var(--spacing-2xl);
+            border-radius: 12px;
+            animation: fadeInUp 0.8s ease-out backwards;
+        }
+
+        .feature-block:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .feature-block h3 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-lg);
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .feature-block p {
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-lg);
+            line-height: 1.8;
+        }
+
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .feature-item {
+            padding: var(--spacing-md);
+            background: rgba(0, 212, 255, 0.05);
+            border-left: 3px solid var(--primary);
+            border-radius: 4px;
+            font-size: var(--font-size-sm);
+        }
+
+        .feature-item strong {
+            color: var(--primary);
+        }
+
+        .feature-cta {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .feature-cta button {
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+            .software-features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Advertising Solutions - Google Ads, Facebook Ads, AdSense, AdMob">
+    <title>Advertising - NEXUS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                        <defs>
+                            <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color: var(--primary); stop-opacity: 1" />
+                                <stop offset="100%" style="stop-color: var(--accent); stop-opacity: 1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 20,80 L 50,20 L 80,80" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="30" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <path d="M 35,50 L 65,50 M 50,35 L 50,65" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                    </svg>
+                    <span>NEXUS</span>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#website-building" class="nav-link">Web Design</a>
+                <a href="advertisement.html" class="nav-link active">Advertising</a>
+                <a href="software.html" class="nav-link">Software</a>
+                <a href="automation.html" class="nav-link">Automation</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="theme-icon sun-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="theme-icon moon-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" style="margin-top: 70px;">
+        <div class="hero-bg">
+            <canvas id="heroCanvas"></canvas>
+            <div class="blur-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Digital Advertising Solutions</h1>
+            <p class="hero-subtitle">Reach your audience across every platform</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('ads-platforms')">
+                    View Platforms
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('ad-contact')">
+                    Get Started
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Advertising Platforms Section -->
+    <section id="ads-platforms" class="service-section">
+        <div class="section-header">
+            <h2>Advertising Platforms</h2>
+            <p>Multi-channel advertising solutions for your business</p>
+        </div>
+
+        <div class="templates-grid" id="adsGrid">
+            <!-- Populated by JavaScript -->
+        </div>
+
+        <div class="ad-info-grid">
+            <div class="info-card">
+                <div class="info-icon">🎯</div>
+                <h3>Targeted Reach</h3>
+                <p>Laser-focused targeting to reach your ideal customers where they are</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📈</div>
+                <h3>ROI Optimization</h3>
+                <p>Data-driven strategies to maximize your advertising return on investment</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🔧</div>
+                <h3>Campaign Management</h3>
+                <p>Full management of your campaigns with continuous optimization</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📊</div>
+                <h3>Detailed Analytics</h3>
+                <p>Comprehensive reporting and insights for informed decisions</p>
+            </div>
+        </div>
+
+        <div class="service-cta">
+            <h3>Ready to Amplify Your Reach?</h3>
+            <button class="btn btn-primary" onclick="scrollToSection('ad-contact')">Request Advertising Plan</button>
+        </div>
+
+        <form id="ad-contact" class="contact-form" onsubmit="handleFormSubmit(event, 'advertising')">
+            <h3>Tell us about your advertising needs</h3>
+            
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Business Type</label>
+                <select name="businessType" required>
+                    <option value="">Select your business type</option>
+                    <option value="ecommerce">E-commerce</option>
+                    <option value="saas">SaaS</option>
+                    <option value="services">Services</option>
+                    <option value="blog">Blog/Content</option>
+                    <option value="app">Mobile App</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Platforms</label>
+                <div class="form-categories">
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="platforms" value="google" required>
+                        <span>Google Ads</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="platforms" value="facebook" required>
+                        <span>Facebook/Instagram</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="platforms" value="adsense" required>
+                        <span>AdSense</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="platforms" value="admob" required>
+                        <span>AdMob</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Monthly Budget</label>
+                <select name="budget" required>
+                    <option value="">Select budget range</option>
+                    <option value="500-1000">$500 - $1,000</option>
+                    <option value="1000-5000">$1,000 - $5,000</option>
+                    <option value="5000-10000">$5,000 - $10,000</option>
+                    <option value="10000+">$10,000+</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Tell us more about your goals</label>
+                <textarea name="message" placeholder="Describe your advertising goals..." rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Advertising Inquiry</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="index.html#website-building">Web Design</a>
+                <a href="advertisement.html">Advertising</a>
+                <a href="software.html">Software</a>
+                <a href="automation.html">Automation</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Discord</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXUS. All rights reserved. | Created with passion and code</p>
+        </div>
+    </footer>
+
+    <style>
+        .ad-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-2xl);
+            margin: var(--spacing-2xl) 0;
+        }
+
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: var(--spacing-xl);
+            border-radius: 12px;
+            text-align: center;
+            transition: all var(--transition-base);
+        }
+
+        .info-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .info-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .info-card h3 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .info-card p {
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

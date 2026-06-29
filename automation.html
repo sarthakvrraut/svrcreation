@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Automation Solutions - Solve your computational problems">
+    <title>Automation - NEXUS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                        <defs>
+                            <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color: var(--primary); stop-opacity: 1" />
+                                <stop offset="100%" style="stop-color: var(--accent); stop-opacity: 1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 20,80 L 50,20 L 80,80" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="30" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                        <path d="M 35,50 L 65,50 M 50,35 L 50,65" stroke="url(#logoGrad2)" fill="none" stroke-width="2"/>
+                    </svg>
+                    <span>NEXUS</span>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#website-building" class="nav-link">Web Design</a>
+                <a href="advertisement.html" class="nav-link">Advertising</a>
+                <a href="software.html" class="nav-link">Software</a>
+                <a href="automation.html" class="nav-link active">Automation</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="theme-icon sun-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="theme-icon moon-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" style="margin-top: 70px;">
+        <div class="hero-bg">
+            <canvas id="heroCanvas"></canvas>
+            <div class="blur-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Automation & Problem Solving</h1>
+            <p class="hero-subtitle">Transform your challenges into automated solutions</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('automation-benefits')">
+                    Learn More
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('problemForm')">
+                    Share Your Problem
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="automation-benefits" class="service-section">
+        <div class="section-header">
+            <h2>Why Automate?</h2>
+            <p>Solve complex computational problems with intelligent automation</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">⏱️</div>
+                <h3>Save Time</h3>
+                <p>Eliminate manual processes and focus on what matters most to your business</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💡</div>
+                <h3>Boost Efficiency</h3>
+                <p>Increase productivity by automating repetitive and complex tasks</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h3>Reduce Errors</h3>
+                <p>Minimize human error with precise, consistent automation solutions</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">📊</div>
+                <h3>Better Insights</h3>
+                <p>Gain deeper insights with data-driven automation and analytics</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Cost Savings</h3>
+                <p>Reduce operational costs through intelligent resource management</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🚀</div>
+                <h3>Scale Easily</h3>
+                <p>Build scalable solutions that grow with your business needs</p>
+            </div>
+        </div>
+
+        <!-- Problem Categories Info -->
+        <div class="categories-info">
+            <h3>Types of Problems We Solve</h3>
+            <div class="category-items">
+                <div class="category-item">
+                    <strong>Data Processing:</strong>
+                    <p>Automate large-scale data transformation, validation, and management</p>
+                </div>
+                <div class="category-item">
+                    <strong>System Integration:</strong>
+                    <p>Connect disparate systems and create seamless data flows</p>
+                </div>
+                <div class="category-item">
+                    <strong>Business Logic:</strong>
+                    <p>Automate complex business workflows and decision-making processes</p>
+                </div>
+                <div class="category-item">
+                    <strong>API Development:</strong>
+                    <p>Build custom APIs to automate interactions with third-party services</p>
+                </div>
+                <div class="category-item">
+                    <strong>Machine Learning:</strong>
+                    <p>Implement ML models to predict and automate outcomes</p>
+                </div>
+                <div class="category-item">
+                    <strong>Report Generation:</strong>
+                    <p>Automate report creation and distribution across your organization</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Problem Form -->
+        <form id="problemForm" class="contact-form" onsubmit="handleFormSubmit(event, 'automation')">
+            <h3>Tell us about your problem</h3>
+            <p style="color: var(--text-secondary); margin-bottom: var(--spacing-lg);">
+                Share the challenges you face, and we&apos;ll design the perfect automation solution for you.
+            </p>
+
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Company/Organization</label>
+                <input type="text" name="organization" placeholder="Company Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Problem Category</label>
+                <select name="category" required>
+                    <option value="">Select the problem category</option>
+                    <option value="data-processing">Data Processing & Analytics</option>
+                    <option value="system-integration">System Integration</option>
+                    <option value="business-logic">Business Logic Automation</option>
+                    <option value="api-development">API Development</option>
+                    <option value="ml-automation">Machine Learning & AI</option>
+                    <option value="report-generation">Report Generation</option>
+                    <option value="workflow-automation">Workflow Automation</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Current Pain Points</label>
+                <div class="form-categories">
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="manual-work">
+                        <span>Manual/Repetitive Work</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="data-errors">
+                        <span>Data Entry Errors</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="slow-process">
+                        <span>Slow Processes</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="system-integration">
+                        <span>System Integration Issues</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="scalability">
+                        <span>Scalability Issues</span>
+                    </label>
+                    <label class="category-checkbox">
+                        <input type="checkbox" name="pain-points" value="reporting">
+                        <span>Reporting Challenges</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Describe your problem in detail</label>
+                <p style="font-size: var(--font-size-sm); color: var(--text-secondary); margin-bottom: var(--spacing-sm);">
+                    Please explain: What is the problem? How does it impact your business? What have you tried so far?
+                </p>
+                <textarea name="problem-description" placeholder="Describe the problem, current workflow, and what you&apos;d like to achieve..." rows="7" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Desired Outcome</label>
+                <textarea name="desired-outcome" placeholder="What does the ideal solution look like for you?" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Timeline & Budget (Optional)</label>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg);">
+                    <select name="timeline">
+                        <option value="">Timeline preference</option>
+                        <option value="urgent">Urgent (1-2 weeks)</option>
+                        <option value="soon">Soon (1 month)</option>
+                        <option value="flexible">Flexible (2-3 months)</option>
+                        <option value="ongoing">Ongoing Project</option>
+                    </select>
+                    <input type="text" name="budget" placeholder="Budget estimate (optional)">
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Problem Statement</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="index.html#website-building">Web Design</a>
+                <a href="advertisement.html">Advertising</a>
+                <a href="software.html">Software</a>
+                <a href="automation.html">Automation</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Discord</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXUS. All rights reserved. | Created with passion and code</p>
+        </div>
+    </footer>
+
+    <style>
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-2xl);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .benefit-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: var(--spacing-xl);
+            border-radius: 12px;
+            text-align: center;
+            transition: all var(--transition-base);
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .benefit-card:nth-child(n) {
+            animation-delay: calc(0.1s * var(--i, 1));
+        }
+
+        .benefit-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .benefit-card h3 {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .benefit-card p {
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+            line-height: 1.6;
+        }
+
+        .categories-info {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: var(--spacing-2xl);
+            border-radius: 12px;
+            margin: var(--spacing-2xl) 0;
+        }
+
+        .categories-info h3 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .category-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-xl);
+        }
+
+        .category-item {
+            padding: var(--spacing-lg);
+            background: var(--bg);
+            border-left: 3px solid var(--primary);
+            border-radius: 4px;
+        }
+
+        .category-item strong {
+            color: var(--primary);
+            font-size: var(--font-size-base);
+        }
+
+        .category-item p {
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+            margin-top: var(--spacing-sm);
+        }
+
+        @media (max-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .category-items {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
